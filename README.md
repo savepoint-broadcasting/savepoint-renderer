@@ -6,10 +6,9 @@ A build of Chromium without a window, packed so that [SavePoint Station Manager]
 
 ## Elements that use it
 
-| Element | Needs the renderer on a server |
+| Element | What it draws |
 |---|---|
-| MilkDrop2 | Yes |
-| Track Meta, Square, Media Item, Audio Waveform Visualizer, Background Layer | No. SavePoint draws these itself |
+| MilkDrop2 | Pictures that move with the music |
 
 It is not tied to MilkDrop. Later elements that draw with WebGL 2 can use the same download.
 
@@ -47,7 +46,7 @@ SavePoint downloads it, checks it and draws a test picture. Only the super admin
 Butterchurn is an engine: it turns sound into MilkDrop pictures, and it is already inside SavePoint. The renderer is the browser that an engine runs in. A server needs both. On Windows and Mac, the browser comes with SavePoint too.
 
 **Do I need it to play my videos?**\
-No. It is used once, while a video is made.
+No. It is used once, during the [pre-rendering process](https://savepoint.fm/docs/features/how-pre-rendering-works).
 
 **Does the Studio use it?**\
 No. In the Studio, your own browser draws the visuals live.
